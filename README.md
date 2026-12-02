@@ -1,11 +1,18 @@
 <!-- codeyam:codespaces-starter-readme -->
-# CodeYam Editor in GitHub Codespaces
+# CodeYam: a lights-on software factory for your coding agent
 
 [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://github.com/codespaces/new?template_repository=codeyam-ai/codespaces-starter)
 
+Queue plans for the coding agent you already use (Claude Code, Codex, Gemini,
+or OpenCode), and CodeYam runs them back to back through the same steps:
+design, tests, scenarios, an audit, and a commit. You come back to screenshots
+of every state and test results instead of every diff. It's free.
+
 Click the button to try the [CodeYam Editor](https://codeyam.com) with nothing
 installed on your own machine. It runs in a GitHub codespace, a Linux machine
-GitHub hosts for you and opens in your browser.
+GitHub hosts for you, and opens in your browser. Or run
+`npx @codeyam-editor/codeyam-editor` in your own project. Other ways to start
+are at [codeyam.com](https://codeyam.com).
 
 ## What happens when you click it
 
