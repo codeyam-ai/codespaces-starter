@@ -11,7 +11,8 @@ of every state and test results instead of every diff. It's free.
 Click the button to try the [CodeYam Editor](https://codeyam.com) with nothing
 installed on your own machine. It runs in a GitHub codespace, a Linux machine
 GitHub hosts for you, and opens in your browser. Or run
-`npx @codeyam-editor/codeyam-editor` in your own project. Other ways to start
+`npm install -g @codeyam-editor/codeyam-editor@latest`, then `codeyam-editor start`
+in your own project. Other ways to start
 are at [codeyam.com](https://codeyam.com).
 
 ## What happens when you click it
